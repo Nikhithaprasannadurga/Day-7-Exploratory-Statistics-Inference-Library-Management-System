@@ -1,0 +1,11 @@
+LIBRARY MANAGEMENT SYSTEM – EXPLORATORY STATISTICS
+===================================================
+Rows analyzed: 360
+Metric: loan_days
+Groups: Fiction, History, Technology
+ANOVA F-statistic: 35.8098
+ANOVA p-value: 6.70545e-15
+Alpha: 0.05
+Conclusion: Statistically significant difference among group means
+
+Interpretation note: one-way ANOVA compares group means; check assumptions (independence, approximate normality, and variance homogeneity) before making a formal conclusion.
